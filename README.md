@@ -9,7 +9,7 @@ Small React 16 exercise, created on StackBlitz in February 2020 ([stackblitz.com
 - 03/02/2020: StackBlitz project turned into a Create React App setup with the `App`, `Person` and `Dropdown` components and the people list from the Star Wars API.
 - 03/02/2020: test for the 10 `Person` components; the request now goes straight to the API, and the `http-proxy-middleware` setup in `src/setupProxy.js` was left commented out.
 - 05/02/2020: small cleanup in `src/App.js`.
-- 2020 to 2023: 26 Dependabot pull requests (20 still open), none merged. No commits since 05/02/2020.
+- 2020 to 2023: 26 Dependabot pull requests (21 still open), none merged. No commits since 05/02/2020.
 
 ## Quick start
 
