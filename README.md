@@ -1,3 +1,25 @@
+# react-z8nnaw (visie2)
+
+Small React 16 exercise, created on StackBlitz in February 2020 ([stackblitz.com/edit/react-z8nnaw](https://stackblitz.com/edit/react-z8nnaw)). It loads the people list from the Star Wars API (`https://swapi.co/api/people` in `src/App.js`), sorts it by name and shows each person as a `Person` card (name in their eye colour, with a delete button) and in a `Dropdown` list that can also remove entries. `src/App.test.js` checks that 10 `Person` components render.
+
+**Status:** inactive since 05/02/2020 (last commit). Dependabot opened dependency-bump pull requests until January 2023; none was merged.
+
+## Recap (2020)
+
+- 03/02/2020: StackBlitz project turned into a Create React App setup with the `App`, `Person` and `Dropdown` components and the people list from the Star Wars API.
+- 03/02/2020: test for the 10 `Person` components; the request now goes straight to the API, and the `http-proxy-middleware` setup in `src/setupProxy.js` was left commented out.
+- 05/02/2020: small cleanup in `src/App.js`.
+- 2020 to 2023: 26 Dependabot pull requests (21 still open), none merged. No commits since 05/02/2020.
+
+## Quick start
+
+```sh
+yarn install
+yarn start
+```
+
+---
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
